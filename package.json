@@ -1,0 +1,13 @@
+{
+  "name": "recaptcha-v3-solver",
+  "version": "1.0.0",
+  "description": "recaptcha v3 token solver with 0.9 score",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "puppeteer-real-browser": "^1.4.0"
+  }
+}
